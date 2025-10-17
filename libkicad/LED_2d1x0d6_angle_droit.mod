@@ -1,0 +1,31 @@
+PCBNEW-LibModule-V1  ven. 27 sept. 2019 11:26:09 CEST
+# encoding utf-8
+$INDEX
+LED_2.1x0.6_angle_droit
+$EndINDEX
+$MODULE LED_2.1x0.6_angle_droit
+Po 0 0 0 15 5D8DD5A4 5D8DD4E6 ~~
+Li LED_2.1x0.6_angle_droit
+Sc 5D8DD4E6
+AR 
+Op 0 0 0
+T0 -197 -2657 315 315 0 47 N V 21 N "LED_2d1x0d6_angle_droit"
+T1 591 -1476 394 394 0 87 N I 21 N "VAL**"
+DS -433 236 433 236 39 21
+DA 0 0 236 237 900 39 21
+$PAD
+Sh "1" R 315 394 0 0 0
+Dr 0 0 0
+At SMD N 00888000
+Ne 0 ""
+Po -453 0
+$EndPAD
+$PAD
+Sh "2" R 315 394 0 0 0
+Dr 0 0 0
+At SMD N 00888000
+Ne 0 ""
+Po 453 0
+$EndPAD
+$EndMODULE  LED_2.1x0.6_angle_droit
+$EndLIBRARY

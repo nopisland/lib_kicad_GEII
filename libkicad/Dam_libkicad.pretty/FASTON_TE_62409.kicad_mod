@@ -1,0 +1,98 @@
+(footprint "FASTON_TE_62409"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.15 -7.7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cb18ec33-2e21-4e68-a6e4-f4b67b0c6eed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "FASTON_TE_62409"
+		(at -1.15 -6.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "202c2e64-a7f7-4b12-a2a3-309ef56f5de8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at -1.15 -7.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "04071935-0ed7-46a8-a893-a86780e02cd6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -1.15 -7.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4312d4a-48f1-462b-88c9-98ccd564c8cb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -1.15 -7.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1ff1fa6b-d38e-411d-8e82-03c6beb7b8aa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -3.8 -0.45)
+		(end 3.8 0.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "8f0d41f5-1ede-4243-8c07-8a170847cdac")
+	)
+	(pad "1" thru_hole oval
+		(at -2.55 0)
+		(size 3 2)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ec201a70-918d-44a7-a619-ef45468edefc")
+	)
+	(pad "1" thru_hole oval
+		(at 2.55 0)
+		(size 3 2)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "c4304d66-17be-47f4-8fe2-d39b9d08a552")
+	)
+)

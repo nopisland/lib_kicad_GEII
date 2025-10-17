@@ -1,0 +1,228 @@
+(footprint "osc_CSTNE"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "SMD Resomator/Filter Murata CSTCE, https://www.murata.com/en-eu/products/productdata/8801162264606/SPEC-CSTNE16M0VH3C000R0.pdf")
+	(tags "SMD SMT ceramic resonator filter")
+	(property "Reference" "REF**"
+		(at 0 -2 0)
+		(layer "F.SilkS")
+		(uuid "c3d2ca41-73c0-460c-bbac-a9838bac9dbe")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+				(bold yes)
+			)
+		)
+	)
+	(property "Value" "osc_CSTNE"
+		(at 0 1.8 0)
+		(layer "F.Fab")
+		(uuid "fd7e66d9-eb91-4599-8763-edc03f9e63f1")
+		(effects
+			(font
+				(size 0.2 0.2)
+				(thickness 0.03)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa21d05d-90e1-429b-bb9f-c9ee4c30c074")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e6700213-76af-46b0-ad41-abd6750f39ac")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f76f8069-84af-4f64-8936-c82fcf24fc1b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.8 -1.175)
+		(end -1.8 1.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "98985588-edc1-49f4-841b-1d76dfab1888")
+	)
+	(fp_line
+		(start 1.8 -1.2)
+		(end 1.8 0.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b4298260-1312-4371-b308-615f1370456b")
+	)
+	(fp_line
+		(start 1.8 0.8)
+		(end 1.8 1.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5bd52853-b61a-48f5-8e3a-0476fa0dbb3b")
+	)
+	(fp_line
+		(start -1.75 -1.2)
+		(end 1.75 -1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e0674818-8023-408a-a34a-fb614aa78e41")
+	)
+	(fp_line
+		(start -1.75 1.2)
+		(end -1.75 -1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e8481080-edc2-4dc9-96c2-186e59e2e011")
+	)
+	(fp_line
+		(start 1.75 -1.2)
+		(end 1.75 1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d066bc43-4a56-423a-800c-35f9f5787400")
+	)
+	(fp_line
+		(start 1.75 1.2)
+		(end -1.75 1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f3459db3-97f5-4341-b86d-f2592892e0e9")
+	)
+	(fp_line
+		(start -1.5 0.3)
+		(end -1.5 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "53323887-69ed-451f-b445-aee6020f5a9f")
+	)
+	(fp_line
+		(start -1 0.8)
+		(end -1.5 0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8dc77701-aad1-4f4e-83cb-c882ae03a4af")
+	)
+	(fp_line
+		(start -1 0.8)
+		(end 1.5 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2cb0ca30-8b7f-4657-9064-9131bafcde54")
+	)
+	(fp_line
+		(start 1.5 -0.8)
+		(end -1.5 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6bc4ca36-b2cb-4536-8399-c2bb54638bad")
+	)
+	(fp_line
+		(start 1.5 0.8)
+		(end 1.5 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8fdc6610-b16e-4b44-b2e4-f581fe29ba2f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.1 -0.05 0)
+		(layer "F.Fab")
+		(uuid "b710931d-b713-4d05-9440-bd5e6444d304")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.2 0)
+		(size 0.6 2.1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "e8971f9c-b555-4ce1-981c-1ef69f89aea1")
+	)
+	(pad "2" smd rect
+		(at 0 0)
+		(size 0.6 2.1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "c3c244d5-04dd-4aa7-a6d4-a35c6fb7ec77")
+	)
+	(pad "3" smd rect
+		(at 1.2 0)
+		(size 0.6 2.1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "4901156d-539c-4809-8bc4-474e88195c2f")
+	)
+	(model "${KISYS3DMOD}/Crystal.3dshapes/Resonator_SMD_muRata_CSTxExxV-3Pin_3.0x1.1mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

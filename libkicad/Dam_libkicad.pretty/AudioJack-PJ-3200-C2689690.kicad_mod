@@ -1,0 +1,148 @@
+(footprint "AudioJack-PJ-3200-C2689690"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "J1"
+		(at 3.3 4.22 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cabc059d-8290-406b-8ea3-db5895772320")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "AudioJack3"
+		(at -2.4 -6.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b138e4d0-a92a-4559-9f5a-c047ddd7d4a8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Dam_libkicad:AudioJack-PJ-3200-C2689690"
+		(at -7.98 -0.37 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "06d368cc-6484-4f28-866e-a03a8ccb12fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -2.1 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b23e5ece-b653-4a27-91bc-37891a214694")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+		(at -9.93 0.48 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4a696c34-8519-4aa3-843d-4e9e18d4aff3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C2689690"
+		(at -5.95 0.57 -90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "10cdb440-516a-4a9b-865c-6c25f657e039")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -5.11 -2.51)
+		(end -2.11 2.49)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "7aa86064-2c92-4e93-8722-33295c919449")
+	)
+	(fp_rect
+		(start -2.11 -3.01)
+		(end 9.09 2.99)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "53847e99-63bf-410f-a888-1596dd332141")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0 270)
+		(size 1.2 1.2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "557a5d69-4740-44b9-a52f-d15a63b9d7bc")
+	)
+	(pad "" np_thru_hole circle
+		(at 6 0 270)
+		(size 1.2 1.2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "aebc2759-4bd4-48f3-83b0-99d2c5a6263c")
+	)
+	(pad "R" thru_hole roundrect
+		(at 2 -2.4)
+		(size 3 1.8)
+		(drill oval 1.5 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "d822aad7-d5e6-4bd2-b1b7-0870f6cad73e")
+	)
+	(pad "S" thru_hole roundrect
+		(at 0 2.4)
+		(size 3 1.8)
+		(drill oval 1.5 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "e0375218-4cd1-4ae9-a8d9-990da1a94bde")
+	)
+	(pad "T" thru_hole roundrect
+		(at 7 2.4)
+		(size 3 1.8)
+		(drill oval 1.5 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "2ac15b18-bf72-41ab-96ab-24a4ceea1882")
+	)
+)

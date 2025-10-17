@@ -1,0 +1,166 @@
+(footprint "POT_PTV09A"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "RV1"
+		(at -0.09906 3.40106 180)
+		(layer "F.SilkS")
+		(uuid "4b6e052b-9440-451e-bc5d-1e91ca55fca9")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+			)
+		)
+	)
+	(property "Value" "PTV09A"
+		(at 0.09906 -1.19888 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "73d45b00-5175-4cbd-b16d-a28547182886")
+		(effects
+			(font
+				(size 1.00076 1.00076)
+				(thickness 0.2019)
+			)
+		)
+	)
+	(property "Footprint" "Dam_libkicad:POT_PTV09A"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "654792f3-602e-47a3-b692-e5655936840a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b36da160-c94c-4c1a-a387-a93a15b57727")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Potentiometer"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5babf4db-2eb9-40d4-88ca-6c0b55ced1c8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -5.00126 -5.4991)
+		(end -5.00126 -2.8)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "022e3183-aed9-4896-91d1-dbaa5ec5eb00")
+	)
+	(fp_line
+		(start -5.00126 -5.4991)
+		(end 5.00126 -5.4991)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "540ff183-1356-42f7-ad6a-d60c5dbb042c")
+	)
+	(fp_line
+		(start -5.00126 5.4991)
+		(end -5.00126 3)
+		(stroke
+			(width 0.24892)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "21e2c0ee-2e29-4415-b4a2-c6d8165d0b66")
+	)
+	(fp_line
+		(start 5.00126 -5.4991)
+		(end 5.00126 -2.8)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4b454c32-1758-4025-a15d-511d911045f1")
+	)
+	(fp_line
+		(start 5.00126 3)
+		(end 5.00126 5.4991)
+		(stroke
+			(width 0.24892)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "20db8c2a-8786-4a04-8511-32afd4ffd321")
+	)
+	(fp_line
+		(start 5.00126 5.4991)
+		(end -5.00126 5.4991)
+		(stroke
+			(width 0.24892)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72a123e1-a620-4cc2-8398-16e53b60328a")
+	)
+	(pad "" thru_hole oval
+		(at -5 0)
+		(size 2 4)
+		(drill oval 0.8 2.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f7f9fba6-1091-4cc2-9053-adb4b825e9c1")
+	)
+	(pad "" thru_hole oval
+		(at 5 0)
+		(size 2 4)
+		(drill oval 0.8 2.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "25c3c68e-470a-4879-adbc-0155cd2f0496")
+	)
+	(pad "1" thru_hole oval
+		(at -2.49936 -7.00024)
+		(size 1.80086 2.49936)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "938c9f28-31c4-44be-8e7a-e2633b4165a2")
+	)
+	(pad "2" thru_hole oval
+		(at 0 -7.00024)
+		(size 1.80086 2.49936)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "eea965d7-7163-403b-bb59-7d92acd50109")
+	)
+	(pad "3" thru_hole oval
+		(at 2.49936 -7.00024)
+		(size 1.80086 2.49936)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "aed4d9d2-9e43-472e-8eb1-d6306144320e")
+	)
+)

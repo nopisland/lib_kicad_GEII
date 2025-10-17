@@ -1,0 +1,67 @@
+PCBNEW-LibModule-V1  sam. 16 juil. 2011 14:27:15 CEST
+# encoding utf-8
+$INDEX
+gull_h_diode
+gull_h_phototransistor
+$EndINDEX
+$MODULE gull_h_diode
+Po 0 0 0 15 4E218260 00000000 ~~
+Li gull_h_diode
+Sc 00000000
+AR
+Op 0 0 0
+T0 -64 -2120 600 600 0 120 N V 21 N "gull_h_diode"
+T1 2094 -1530 600 600 0 120 N I 21 N "VAL**"
+DS 470 -1114 470 -854 47 21
+DS -800 -1110 -800 -854 47 21
+DA -164 -490 -794 -1122 900 47 21
+DS -800 -348 -804 -852 47 21
+DS -800 -852 766 -852 47 21
+DS 788 -852 784 -356 47 21
+DS -802 -350 788 -350 47 21
+$PAD
+Sh "1" R 236 630 0 0 0
+Dr 0 0 0
+At SMD N 00888000
+Ne 0 ""
+Po 600 0
+$EndPAD
+$PAD
+Sh "2" R 236 630 0 0 0
+Dr 0 0 0
+At SMD N 00888000
+Ne 0 ""
+Po -600 0
+$EndPAD
+$EndMODULE  gull_h_diode
+$MODULE gull_h_phototransistor
+Po 0 0 0 15 4E218384 00000000 ~~
+Li gull_h_phototransistor
+Sc 00000000
+AR 
+Op 0 0 0
+T0 -64 -2120 600 600 0 120 N V 21 N "gull_h_phototransistor"
+T1 2094 -1530 600 600 0 120 N I 21 N "VAL**"
+DS 470 -1114 470 -854 47 21
+DS -800 -1110 -800 -854 47 21
+DA -164 -490 -794 -1122 900 47 21
+DS -800 -348 -804 -852 47 21
+DS -800 -852 766 -852 47 21
+DS 788 -852 784 -356 47 21
+DS -802 -350 788 -350 47 21
+$PAD
+Sh "1" R 236 630 0 0 0
+Dr 0 0 0
+At SMD N 00888000
+Ne 0 ""
+Po 600 0
+$EndPAD
+$PAD
+Sh "3" R 236 630 0 0 0
+Dr 0 0 0
+At SMD N 00888000
+Ne 0 ""
+Po -600 0
+$EndPAD
+$EndMODULE  gull_h_phototransistor
+$EndLIBRARY
