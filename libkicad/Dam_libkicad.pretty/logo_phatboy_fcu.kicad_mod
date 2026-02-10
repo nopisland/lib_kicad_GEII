@@ -1,4 +1,4 @@
-(footprint "phatboy_logo"
+(footprint "logo_phatboy_fcu"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -16,7 +16,7 @@
 			)
 		)
 	)
-	(property "Value" "phatboy_logo"
+	(property "Value" "logo_phatboy_fcu"
 		(at -20.76268 14.098554 0)
 		(unlocked yes)
 		(layer "F.Fab")
