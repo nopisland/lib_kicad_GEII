@@ -1,0 +1,124 @@
+(footprint "B43544-E2228"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 1.97 0.035 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8ec97e1a-fb71-4443-bb45-33dd001d76df")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "B43544-E2228"
+		(at 1.97 0.035 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8aa503d3-4efb-4d0b-b20a-596737a12fd1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "409a9631-22f2-4f8e-a058-159e6679d24d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12ef8507-a61c-461f-accd-6aac8098f3c8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_circle
+		(center 1.97 0.035)
+		(end 15.22 0.035)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "b33ef04f-bb5b-4082-b23a-c9dbc8e61600")
+	)
+	(fp_circle
+		(center 1.97 0.035)
+		(end 19.47 0.035)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "ea22fabd-8a1c-4033-b874-2cd4a3e377fd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.97 0.035 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "660731f8-17b1-407e-a184-ad16c81a6db9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -2.38 2.67)
+		(size 4 4)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "fe94049b-f2f5-47db-9c86-47c59e495878")
+	)
+	(pad "2" thru_hole circle
+		(at 5.82 -3.1)
+		(size 4 4)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "2e7ae984-e551-41b6-a0c7-10865b6aa4ec")
+	)
+	(pad "2" thru_hole circle
+		(at 5.82 2.67)
+		(size 5 5)
+		(drill 3.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "a13efdb2-ffd1-4323-bdf9-3505a5697283")
+	)
+	(group ""
+		(uuid "3a7e8acf-5116-4951-9ddb-82602e0d9dca")
+		(members "2e7ae984-e551-41b6-a0c7-10865b6aa4ec" "a13efdb2-ffd1-4323-bdf9-3505a5697283"
+			"fe94049b-f2f5-47db-9c86-47c59e495878"
+		)
+	)
+	(embedded_fonts no)
+)
