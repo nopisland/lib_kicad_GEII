@@ -1,0 +1,225 @@
+(footprint "PowerPAK_SO8L"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "PowerPAK_SO8L (https://www.vishay.com/docs/71655/powerpak.pdf, https://www.vishay.com/docs/72599/72599.pdf)")
+	(tags "PowerPAK_SO8L")
+	(property "Reference" "Q5"
+		(at 2.19 -3.5 180)
+		(layer "F.SilkS")
+		(uuid "a5910424-ce03-463d-b0b6-63c9a0303174")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SI7149"
+		(at 0 3.5 180)
+		(layer "F.Fab")
+		(uuid "4144e36d-ef47-4b99-ba49-255de7bcda21")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "318c516a-44c6-4988-b7de-ada966010fcb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "P-MOSFET transistor, gate/source/drain"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "225d99ea-545f-45af-a398-a64ad9fde091")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "piServo.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.4 -2.67)
+		(end 2.945 -2.67)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "406488db-29ad-4a3c-b368-3e8059213163")
+	)
+	(fp_line
+		(start -2.945 2.67)
+		(end 2.945 2.67)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d2bc8b92-7ab8-4ff2-8e12-f243fea8d519")
+	)
+	(fp_line
+		(start -3.55 -2.75)
+		(end -3.55 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4d9d4ad8-e498-4104-9e16-f29c1f0b3b69")
+	)
+	(fp_line
+		(start -3.55 -2.75)
+		(end 3.55 -2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0b7b0956-7c67-4a76-aec4-9392b407a329")
+	)
+	(fp_line
+		(start -3.55 2.75)
+		(end 3.55 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "26fd346a-5968-4e9f-8bd1-bb64199aa749")
+	)
+	(fp_line
+		(start 3.55 -2.75)
+		(end 3.55 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8a502a92-64c6-4e05-a663-1a4a6ac8e438")
+	)
+	(fp_line
+		(start -2.945 2.45)
+		(end -2.945 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1c148a24-9515-435e-afee-9cd0aaea2ca5")
+	)
+	(fp_line
+		(start -1.945 -2.45)
+		(end -2.945 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "83b98f78-6a35-464b-a925-9093a37fd0f4")
+	)
+	(fp_line
+		(start -1.945 -2.45)
+		(end 2.945 -2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0b47984f-9655-442d-ab2b-c39bd9e3ff71")
+	)
+	(fp_line
+		(start 2.945 -2.45)
+		(end 2.945 2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "15d0d121-2c12-432a-b08f-09dbbd083f59")
+	)
+	(fp_line
+		(start 2.945 2.45)
+		(end -2.945 2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7bd34e6c-4dae-4e61-b2cb-aac1ee913f75")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "eccd7e79-db9d-4f91-9263-ac79ae3690dc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.7575 1.905)
+		(size 1.445 0.61)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a8d74899-d51f-4475-a3ca-bf05a350dca8")
+	)
+	(pad "2" smd rect
+		(at -2.7575 -1.905)
+		(size 1.445 0.61)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "350b18d9-171d-41e5-9d1a-155381381a4e")
+	)
+	(pad "2" smd rect
+		(at -2.7525 -0.635)
+		(size 1.435 0.61)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5b22e5ff-2328-4301-97c0-5b660c218d48")
+	)
+	(pad "2" smd rect
+		(at -2.7525 0.635)
+		(size 1.435 0.61)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4f72e898-416b-4fe1-8c75-2b40adfbbf86")
+	)
+	(pad "3" smd rect
+		(at 0.69 0)
+		(size 3.81 3.91)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ccfbe7e7-dcab-4005-a371-3695c81cd12d")
+	)
+	(pad "3" smd rect
+		(at 2.8875 0)
+		(size 1.205 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6c963eb5-e878-4e7c-932d-0f391b4f43e7")
+	)
+	(embedded_fonts no)
+	(model "${KICAD6_3DMODEL_DIR}/Package_SO.3dshapes/PowerPAK_SO-8_Single.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,268 @@
+(footprint "PowerPAK_SO-8_GSD_handsoldering"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "PowerPAK SO-8 Single (https://www.vishay.com/docs/71655/powerpak.pdf, https://www.vishay.com/docs/72599/72599.pdf)")
+	(tags "PowerPAK SO-8 Single")
+	(property "Reference" "Q2"
+		(at -3.02 -3.74 0)
+		(layer "F.SilkS")
+		(uuid "12981063-1434-4693-9c58-abb7096a8cf3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SIR876"
+		(at 0 3.5 0)
+		(layer "F.Fab")
+		(uuid "78151897-744f-438e-ad17-86e301ae1db0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Package_SO:PowerPAK_SO-8_Single"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "36481bd4-bd18-48d0-b706-db086fd912bd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.vishay.com/docs/73152/si7336adp.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3eb5ea3b-3fb2-4b99-bfa9-a54c85eaabe1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d1fff2ae-425a-46fc-8736-23d793141291")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.945 -2.57)
+		(end -1.6 -2.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a14c2a1-f613-4b13-ba57-59022752f9b0")
+	)
+	(fp_line
+		(start -2.945 2.57)
+		(end -1.65 2.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c20796b4-f99f-4034-b373-9319e96297ba")
+	)
+	(fp_poly
+		(pts
+			(xy -4.435378 -1.92427) (xy -4.765378 -2.16427) (xy -4.765378 -1.68427) (xy -4.435378 -1.92427)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "5d88c6be-5b4d-4048-ab5d-8031333ff8d7")
+	)
+	(fp_line
+		(start -3.55 -2.75)
+		(end -3.55 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c7977e92-379e-40fa-855d-5e4c40a515e2")
+	)
+	(fp_line
+		(start -3.55 -2.75)
+		(end 3.55 -2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eeed9d03-6d2b-4bb6-93ac-dfb6341cc585")
+	)
+	(fp_line
+		(start -3.55 2.75)
+		(end 3.55 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8a55d915-8a32-4c4e-abb0-0aa77fec1b3e")
+	)
+	(fp_line
+		(start 3.55 -2.75)
+		(end 3.55 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "253210b7-1faf-43ed-a3fa-5bd4270a35f2")
+	)
+	(fp_line
+		(start -2.945 2.45)
+		(end -2.945 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ccf56ded-6879-4c95-89e5-09529f8481bd")
+	)
+	(fp_line
+		(start -1.945 -2.45)
+		(end -2.945 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1eb4fa26-3e24-4960-ba2d-bf737535c546")
+	)
+	(fp_line
+		(start -1.945 -2.45)
+		(end 2.945 -2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8e195553-1600-420c-8e84-1c4241d5e63a")
+	)
+	(fp_line
+		(start 2.945 -2.45)
+		(end 2.945 2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5dea6fa0-e46d-4af0-88f5-34bb15140b06")
+	)
+	(fp_line
+		(start 2.945 2.45)
+		(end -2.945 2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "23b4bdca-044d-420e-9ce8-fa2229fcf03a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "48b9c1c8-cd0a-4c66-80cf-9583cad246ce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.02 1.905)
+		(size 2 0.61)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "64d8d4d1-d505-44de-afe1-583b5c6e022a")
+	)
+	(pad "2" smd rect
+		(at -3.02 -1.905)
+		(size 2 0.61)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "8518b327-09ae-47c0-a1a7-adfd2e7dc7b0")
+	)
+	(pad "2" smd rect
+		(at -3.02 -0.635)
+		(size 2 0.61)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "158be8e8-4aa5-49ad-afbc-4f312bf1824c")
+	)
+	(pad "2" smd rect
+		(at -3.02 0.635)
+		(size 2 0.61)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "fb1b85fb-dd43-4409-a243-1459030ec1d4")
+	)
+	(pad "3" smd rect
+		(at 0.645471 0.035)
+		(size 3.720942 6.89)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "567a99e7-7dd1-49eb-8b5f-907016be7d47")
+	)
+	(pad "3" smd rect
+		(at 3.245 -1.905)
+		(size 2 0.61)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "a9e40dbc-48ca-43b1-9d55-cd9da2b8cb14")
+	)
+	(pad "3" smd rect
+		(at 3.245 -0.635)
+		(size 2 0.61)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "98b1ebd4-da23-4d59-ae08-b3b23e4dd309")
+	)
+	(pad "3" smd rect
+		(at 3.245 0.635)
+		(size 2 0.61)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "c48f8578-a6f8-46e1-993d-5a69e6d2b9d2")
+	)
+	(pad "3" smd rect
+		(at 3.245 1.905)
+		(size 2 0.61)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "ce399481-49bf-4b59-a881-51100d8ca136")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/Package_SO.3dshapes/PowerPAK_SO-8_Single.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

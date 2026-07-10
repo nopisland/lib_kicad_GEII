@@ -1,2 +1,0 @@
-metal 0.7535
-plastique noir 0.0875

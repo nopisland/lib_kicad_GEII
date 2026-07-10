@@ -1,0 +1,135 @@
+(footprint "breadboard_400"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 35.7 16.3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3983cdb8-3c17-408a-a8a2-3ebe4618575a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "breadboard_400"
+		(at 36.6 20.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b3b10ae1-4dd3-4f5d-a4e9-1e62d9aeb70b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3790cd6a-c6f1-44c1-b11b-ec9976f1b19d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "26687969-f10d-47a9-8324-86882d864e27")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "06477039-e91f-4fc9-944f-9e4f3168821a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -1.6 3.2)
+		(end 0 6.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill none)
+		(layer "User.2")
+		(uuid "1551ef24-4364-46be-ba5c-c745b073c788")
+	)
+	(fp_rect
+		(start -1.6 25.7)
+		(end 0 28.9)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill none)
+		(layer "User.2")
+		(uuid "c5fec00c-c0cf-4c08-aa58-ae7e40f415af")
+	)
+	(fp_rect
+		(start -1.6 48.2)
+		(end 0 51.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill none)
+		(layer "User.2")
+		(uuid "b53c56f9-a433-4a23-9ab7-3571a0c24045")
+	)
+	(fp_rect
+		(start 0 0)
+		(end 82.51 54.3)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill none)
+		(layer "User.2")
+		(uuid "bc095c89-cc8b-4e06-ac20-a895fd5f41ef")
+	)
+	(fp_rect
+		(start 12.4 -1.6)
+		(end 15.6 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill none)
+		(layer "User.2")
+		(uuid "66ee9d08-3b9f-4df8-b05f-a1f94c0324b3")
+	)
+	(fp_rect
+		(start 67 -1.6)
+		(end 70.2 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill none)
+		(layer "User.2")
+		(uuid "4585c428-2fec-4394-b94b-f597cb8e973c")
+	)
+)
